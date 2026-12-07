@@ -14,6 +14,8 @@ import {
   SiPostgresql,
   SiExpress,
   SiDocker,
+  SiSupabase,
+  SiVercel,
 } from "react-icons/si";
 
 // name → { icon, brand color }. Add a line here to add a tool.
@@ -27,8 +29,10 @@ const badges: { name: string; icon: IconType; color: string }[] = [
   { name: "Node.js", icon: SiNodedotjs, color: "#8cc84b" },
   { name: "Express", icon: SiExpress, color: "#ffffff" },
   { name: "PostgreSQL", icon: SiPostgresql, color: "#4169e1" },
+  { name: "Supabase", icon: SiSupabase, color: "#3ecf8e" },
   { name: "Docker", icon: SiDocker, color: "#2496ed" },
   { name: "Next.js", icon: SiNextdotjs, color: "#ffffff" },
+  { name: "Vercel", icon: SiVercel, color: "#ffffff" },
   { name: "Tailwind CSS", icon: SiTailwindcss, color: "#38bdf8" },
   { name: "Git", icon: SiGit, color: "#f05032" },
   { name: "Unity 3D", icon: SiUnity, color: "#ffffff" },

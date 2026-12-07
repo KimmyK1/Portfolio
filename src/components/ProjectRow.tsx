@@ -13,7 +13,8 @@ export default function ProjectRow({ project }: { project: Project }) {
           src={project.image}
           alt={project.imageAlt}
           fill
-          sizes="(min-width: 1024px) 960px, 100vw"
+          sizes="(min-width: 1024px) 1440px, 150vw"
+          quality={90}
           className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
         />
       </div>

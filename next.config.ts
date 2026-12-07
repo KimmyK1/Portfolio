@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    // 90 keeps text in UI screenshots sharp; 75 is the Next.js default
+    qualities: [75, 90],
+  },
 };
 
 export default nextConfig;

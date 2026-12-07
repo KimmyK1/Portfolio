@@ -10,7 +10,8 @@ export default function StudyCard({ study }: { study: Project }) {
           src={study.image}
           alt={study.imageAlt}
           fill
-          sizes="(min-width: 768px) 400px, 100vw"
+          sizes="(min-width: 768px) 1100px, 150vw"
+          quality={90}
           className="object-cover object-top"
         />
       </div>
