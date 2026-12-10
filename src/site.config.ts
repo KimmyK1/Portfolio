@@ -46,7 +46,7 @@ export const config = {
         "Online study that adjusts oven lighting images to each participant's screen before they judge them. Built for a design challenge Electrolux gave us in a UX course at KTH. Next.js frontend with a Supabase backend.",
       image: "/projects/evenlight.png",
       imageAlt: "Three phone screens from the Evenlight study: a screen check, an oven rating and a spot-the-difference task",
-      imageAspect: "1920/640",
+      imageAspect: "2852/1320",
       links: [
         { label: "Try the study", href: "https://evenlights.vercel.app" },
         { label: "View code", href: "https://github.com/KimmyK1/EvenLight" },
