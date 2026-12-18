@@ -39,14 +39,30 @@ export const config = {
 
   projects: [
     {
+      title: "Hear Me Out",
+      year: 2026,
+      category: "programming",
+      description:
+        "A web app where young people in Bromma post ideas, vote on each other's in order to make them happen. Built for Bromma district administration in the OpenLab course at KTH whose mission is to increase youth influence and participation, especially regarding ANDTS initiatives. Next.js frontend with a Supabase backend.",
+      image: "/projects/hear-me-out.png",
+      imageAlt: "Three phone screens from Hear Me Out: voting on an idea for later weekend buses from Brommaplan, posting a new idea for ping pong tables at Islandstorget, and poll results from Mariehälls fritidsgård",
+      imageAspect: "2852/1300",
+      links: [
+        { label: "Try the app", href: "https://hearmeoutbromma.vercel.app" },
+        // Uncomment and add the URL to show these links
+        // { label: "Watch the demo", href: "" },
+        // { label: "View code", href: "" },
+      ],
+    },
+    {
       title: "Evenlight",
       year: 2026,
       category: "programming",
       description:
         "Online study that adjusts oven lighting images to each participant's screen before they judge them. Built for a design challenge Electrolux gave us in a UX course at KTH. Next.js frontend with a Supabase backend.",
-      image: "/projects/evenlight.png",
+      image: "/projects/evenlight-v2.png",
       imageAlt: "Three phone screens from the Evenlight study: a screen check, an oven rating and a spot-the-difference task",
-      imageAspect: "2852/1320",
+      imageAspect: "2852/1300",
       links: [
         { label: "Try the study", href: "https://evenlights.vercel.app" },
         { label: "View code", href: "https://github.com/KimmyK1/EvenLight" },
@@ -89,6 +105,7 @@ export const config = {
         "Web app where friends swipe to discover films to watch together",
       image: "/projects/moviemates.png",
       imageAlt: "MovieMates app interface",
+      imageAspect: "1889/889",
       links: [{ label: "View", href: "https://moviemates-app.vercel.app/" }],
     },
     {
@@ -98,6 +115,7 @@ export const config = {
       description: "Data-driven visualization project exploring dating statistics.",
       image: "/projects/statistically-single.png",
       imageAlt: "Statistically Single visualization",
+      imageAspect: "1896/899",
       links: [{ label: "View", href: "https://statistically-single.vercel.app/" }],
     },
     {

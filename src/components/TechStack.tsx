@@ -1,6 +1,7 @@
 import type { IconType } from "react-icons";
 import { FaJava } from "react-icons/fa";
-import { TbBrandCSharp } from "react-icons/tb";
+import { FaMasksTheater } from "react-icons/fa6";
+import { TbBrandCSharp, TbBrandFramerMotion } from "react-icons/tb";
 import {
   SiPython,
   SiJavascript,
@@ -16,6 +17,7 @@ import {
   SiDocker,
   SiSupabase,
   SiVercel,
+  SiVitest,
 } from "react-icons/si";
 
 // name → { icon, brand color }. Add a line here to add a tool.
@@ -34,6 +36,9 @@ const badges: { name: string; icon: IconType; color: string }[] = [
   { name: "Next.js", icon: SiNextdotjs, color: "#ffffff" },
   { name: "Vercel", icon: SiVercel, color: "#ffffff" },
   { name: "Tailwind CSS", icon: SiTailwindcss, color: "#38bdf8" },
+  { name: "Motion", icon: TbBrandFramerMotion, color: "#fff312" },
+  { name: "Vitest", icon: SiVitest, color: "#6e9f18" },
+  { name: "Playwright", icon: FaMasksTheater, color: "#2ead33" },
   { name: "Git", icon: SiGit, color: "#f05032" },
   { name: "Unity 3D", icon: SiUnity, color: "#ffffff" },
 ];
