@@ -49,9 +49,8 @@ export const config = {
       imageAspect: "2852/1300",
       links: [
         { label: "Try the app", href: "https://hearmeoutbromma.vercel.app" },
-        // Uncomment and add the URL to show these links
-        // { label: "Watch the demo", href: "" },
-        // { label: "View code", href: "" },
+         { label: "Watch the demo", href: "https://youtu.be/OjYnz_sPSts" },
+         { label: "View code", href: "https://github.com/KimmyK1/SuggestionBox" },
       ],
     },
     {
