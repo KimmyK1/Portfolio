@@ -43,7 +43,7 @@ export const config = {
       year: 2026,
       category: "programming",
       description:
-        "A web app where young people in Bromma post ideas, vote on each other's in order to make them happen. Built for Bromma district administration in the OpenLab course at KTH whose mission is to increase youth influence and participation, especially regarding ANDTS initiatives. Next.js frontend with a Supabase backend.",
+        "A web app where young people in Bromma post ideas, vote on each other's and follow them all the way to an answer. Built with Bromma district administration in the OpenLab course at KTH to give young people more say in local decisions and prevention work. Next.js frontend with a Supabase backend.",
       image: "/projects/hear-me-out.png",
       imageAlt: "Three phone screens from Hear Me Out: voting on an idea for later weekend buses from Brommaplan, posting a new idea for ping pong tables at Islandstorget, and poll results from Mariehälls fritidsgård",
       imageAspect: "2852/1300",
